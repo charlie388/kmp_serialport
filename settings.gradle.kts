@@ -1,4 +1,4 @@
-rootProject.name = "TestKMP"
+rootProject.name = "kmpSerialport"
 
 pluginManagement {
     repositories {

@@ -17,14 +17,14 @@ dependencies {
 
 compose.desktop {
     application {
-        mainClass = "com.example.testkmp.MainKt"
+        mainClass = "com.example.kmpSerialport.MainKt"
 
         // 加入這行來允許原生函式庫存取並消除警告
         jvmArgs("--enable-native-access=ALL-UNNAMED")
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "com.example.testkmp"
+            packageName = "com.example.kmpSerialport"
             packageVersion = "1.0.0"
         }
     }

@@ -1,4 +1,4 @@
-package com.example.testkmp
+package com.example.kmpSerialport
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

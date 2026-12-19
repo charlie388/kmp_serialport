@@ -1,4 +1,4 @@
-package com.example.testkmp
+package com.example.kmpSerialport
 
 class Greeting {
     private val platform = getPlatform()

@@ -1,4 +1,4 @@
-package com.example.testkmp
+package com.example.kmpSerialport
 
 interface Platform {
     val name: String

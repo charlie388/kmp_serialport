@@ -1,4 +1,4 @@
-package com.example.testkmp
+package com.example.kmpSerialport
 
 import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.application
@@ -6,7 +6,7 @@ import androidx.compose.ui.window.application
 fun main() = application {
     Window(
         onCloseRequest = ::exitApplication,
-        title = "Test KMP",
+        title = "kmp_serialport demo",
     ) {
         App()
     }

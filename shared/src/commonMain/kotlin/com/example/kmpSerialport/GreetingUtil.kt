@@ -1,4 +1,4 @@
-package com.example.testkmp
+package com.example.kmpSerialport
 
 fun sayHello(to: String): String =
     "Hello, $to!"
